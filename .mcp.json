@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "solidcraft-live": {
+      "type": "stdio",
+      "command": "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
+      "args": ["mcp", "--connect", "127.0.0.1:7878", "--allow-path", "/Users/luammenezes/code/3d-modeling"]
+    }
+  }
+}

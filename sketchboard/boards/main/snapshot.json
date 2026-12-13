@@ -1,0 +1,12 @@
+{
+  "minX": 0,
+  "minY": -356,
+  "maxX": 11737.7,
+  "maxY": 1535.034028192388,
+  "padding": 20,
+  "pngWidth": 2400,
+  "pngHeight": 393,
+  "scale": 0.20377493058916427,
+  "note": "sceneX = minX - padding + pixelX/scale ; sceneY = minY - padding + pixelY/scale",
+  "updatedAt": "2026-12-13T19:17:06.615Z"
+}
