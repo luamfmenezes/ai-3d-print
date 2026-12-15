@@ -4,17 +4,23 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sketchboard</title>
+  <!-- load the hand-drawn fonts up front so text does not pop in / re-render after the board appears -->
+  <link rel="preload" href="/vendor/excalidraw-assets/Virgil.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/vendor/excalidraw-assets/Cascadia.woff2" as="font" type="font/woff2" crossorigin />
   <style>
     html, body, #root { margin: 0; height: 100%; width: 100%; overflow: hidden; background: #fff; }
     .sb-pill { font: 12px/1 system-ui, sans-serif; padding: 7px 10px; border-radius: 8px; background: var(--island-bg-color, #f3f3f6);
-      color: var(--text-primary-color, #333); display: flex; gap: 8px; align-items: center; white-space: nowrap; box-shadow: var(--shadow-island); }
+      color: var(--text-primary-color, #333); display: flex; min-width: 92px; box-sizing: border-box; gap: 8px; align-items: center; white-space: nowrap; box-shadow: var(--shadow-island); }
     .sb-dot { width: 8px; height: 8px; border-radius: 50%; background: #2f9e44; }
     .sb-btn, .sb-select { font: 13px/1 system-ui, sans-serif; padding: 7px 10px; border-radius: 8px; border: 0; cursor: pointer;
       background: var(--island-bg-color, #f3f3f6); color: var(--text-primary-color, #333); box-shadow: var(--shadow-island); }
     .sb-btn:hover { filter: brightness(0.95); }
+    .sb-btn.active { background: var(--color-primary-light, #e0dfff); outline: 1px solid var(--color-primary, #6965db); }
+    .excalidraw.sb-measuring .excalidraw__canvas.interactive { cursor: crosshair !important; }
     .sb-modal { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; z-index: 9999; }
     .sb-dialog { background: #fff; color: #1e1e1e; border-radius: 12px; padding: 16px; width: min(340px, calc(100vw - 32px));
       font: 14px/1.4 system-ui, sans-serif; box-shadow: 0 10px 40px rgba(0,0,0,.25); }
+    .sb-loading { height: 100%; background: #fff; }
     .sb-dot.saving { background: #f08c00; } .sb-dot.error { background: #e03131; } .sb-dot.claude { background: #7048e8; }
   </style>
 </head>

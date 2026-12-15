@@ -33,6 +33,9 @@ board picker (top right) has "+ new board". `node tools/sketchboard/cli.mjs boar
 - Read `tools/sketchboard/boards/<b>/snapshot.png` (re-exported by the open browser after every change).
 - `node tools/sketchboard/cli.mjs list --board <b>` gives element ids, author and scene coords.
 - Snapshot pixels → scene: `--px` on any draw command, mapping in `snapshot.json`.
+- **📏 Measure** (board top right): drag → `|— ? mm —|`, type the value. It is an arrow with bar heads and a
+  bound label (`customData.kind = "dimension"`), so the label text is the user's measure; editing it never
+  changes the line. Claude draws the same with `cli.mjs dim "55mm" --from x,y --to x,y`.
 - Lines the user drew over a phone photo, with a length written next to one ("30cm"), are measurable:
   `node tools/helpers/board_measure.mjs --board <b>` (see the how-to-handle-measures skill).
 

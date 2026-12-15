@@ -58,7 +58,7 @@ export function mergeElements(a = [], b = []) {
   return [...bIds, ...rest].map((id) => byId.get(id));
 }
 
-export function readFiles(board) {
+export function readFiles(board, only = null) {
   const dir = path.join(boardDir(board), "files");
   const out = {};
   for (const name of fs.readdirSync(dir)) {
@@ -66,6 +66,7 @@ export function readFiles(board) {
     const mimeType = MIME[ext];
     if (!mimeType) continue;
     const id = path.basename(name, path.extname(name));
+    if (only && !only.has(id)) continue;
     const st = fs.statSync(path.join(dir, name));
     out[id] = { id, mimeType, created: st.mtimeMs, dataURL: `data:${mimeType};base64,${fs.readFileSync(path.join(dir, name)).toString("base64")}` };
   }
@@ -73,12 +74,13 @@ export function readFiles(board) {
 }
 
 export function saveFile(board, { id, mimeType, dataURL }) {
-  if (!id || !dataURL) return;
+  if (!id || !dataURL) return null;
   const safeId = String(id).replace(/[^a-zA-Z0-9_-]/g, "");
   const ext = EXT[mimeType] || "png";
   const file = path.join(boardDir(board), "files", `${safeId}.${ext}`);
-  if (fs.existsSync(file)) return;
+  if (fs.existsSync(file)) return null;
   fs.writeFileSync(file, Buffer.from(dataURL.split(",")[1], "base64"));
+  return path.basename(file);
 }
 
 export function mimeFromPath(p) {

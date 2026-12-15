@@ -37,6 +37,7 @@ and shows a live picture of the board. Requests from other devices need the toke
     node cli.mjs text "too thin here" --x 120 --y 40
     node cli.mjs rect|ellipse --x --y --w --h
     node cli.mjs arrow --from x,y --to x,y [--label "..."]
+    node cli.mjs dim "55mm" --from x,y --to x,y      # measure line |— 55mm —| (same as the board's 📏 Measure tool)
     node cli.mjs line --points "x,y x,y ..." [--closed]
     node cli.mjs delete <id...> | clear [--author claude]
     # common: --board name  --color "#e03131"  --dashed  --px (coords = pixels in snapshot.png)

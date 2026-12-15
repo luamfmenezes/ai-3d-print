@@ -11,6 +11,7 @@
 //   node cli.mjs rect|ellipse --x --y --w --h [--fill "#ffec99"]
 //   node cli.mjs arrow --from x,y --to x,y [--label "text"]
 //   node cli.mjs line --points "x,y x,y x,y" [--closed]
+//   node cli.mjs dim "55mm" --from x,y --to x,y [--size 20]   measure line |— 55mm —| (label bound to the line)
 //   node cli.mjs draw spec.json | -                    a whole diagram at once (see README "draw spec")
 //   node cli.mjs delete <id...> | --author claude
 //   node cli.mjs clear [--author claude]
@@ -175,6 +176,19 @@ switch (cmd) {
     const a = P(...pair(opt.from)), b = P(...pair(opt.to));
     out = add(linear("arrow", [a, b], { startArrowhead: null, endArrowhead: "arrow", roundness: { type: 2 } }));
     if (opt.label) add(textEl(opt.label, a[0] + (a[0] <= b[0] ? -10 : 10), a[1] - 30, 20));
+    break;
+  }
+  case "dim": {
+    // same shape as the board's 📏 tool: arrow with bar heads + bound label (editing the label never resizes it)
+    const a = P(...pair(opt.from)), b = P(...pair(opt.to));
+    const label = pos.join(" ") || "? mm", size = num(opt.size, 20);
+    const line = linear("arrow", [a, b], { startArrowhead: "bar", endArrowhead: "bar", roughness: 0, strokeWidth: num(opt.width, 1),
+      roundness: null, customData: { author: "claude", kind: "dimension" } });
+    const t = textEl(label, 0, 0, size);
+    Object.assign(t, { containerId: line.id, textAlign: "center", verticalAlign: "middle",
+      x: (a[0] + b[0]) / 2 - t.width / 2, y: (a[1] + b[1]) / 2 - t.height / 2 });
+    line.boundElements = [{ type: "text", id: t.id }];
+    out = add(line, t);
     break;
   }
   case "line": {
