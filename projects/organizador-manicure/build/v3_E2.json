@@ -1,0 +1,1707 @@
+{
+ "commands": [
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 0,
+    "name": "E2 Base sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     257.6,
+     -2.4
+    ],
+    "p1": [
+     449.40000000000003,
+     85.39999999999999
+    ],
+    "radius": 12.4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "name": "E2 Base",
+    "body_name": "E2 Base"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      353.5,
+      -2.4,
+      12
+     ]
+    ],
+    "radius": 1.5,
+    "name": "E2 Base borda"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 2,
+    "name": "E2 Base assento sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     259.7,
+     -0.3
+    ],
+    "p1": [
+     447.29999999999995,
+     83.3
+    ],
+    "radius": 10.3
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 50,
+    "operation": "cut",
+    "name": "E2 Base assento",
+    "targets": [
+     "E2 Base"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Base"
+    ],
+    "color": "#cfd8dc"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 2,
+    "name": "E2 Frente sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     260,
+     0
+    ],
+    "p1": [
+     447,
+     83
+    ],
+    "radius": 10
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 62,
+    "operation": "new",
+    "name": "E2 Frente",
+    "body_name": "E2 Frente"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      353.5,
+      0,
+      64
+     ]
+    ],
+    "radius": 3,
+    "name": "E2 Frente borda"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2 bolso pinc sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     270,
+     8
+    ],
+    "p1": [
+     334,
+     32
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso pinc",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 34,
+    "name": "E2 bolso esm0 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     337,
+     5
+    ],
+    "p1": [
+     367,
+     35
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso esm0",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 34,
+    "name": "E2 bolso esm1 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     370,
+     5
+    ],
+    "p1": [
+     400,
+     35
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso esm1",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 34,
+    "name": "E2 bolso esm2 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     403,
+     5
+    ],
+    "p1": [
+     433,
+     35
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso esm2",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2 bolso alic sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     270,
+     38
+    ],
+    "p1": [
+     358,
+     78
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso alic",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2 bolso lixa sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     361,
+     38
+    ],
+    "p1": [
+     383,
+     78
+    ],
+    "radius": 3
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso lixa",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2 bolso gramp sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     386,
+     38
+    ],
+    "p1": [
+     437,
+     78
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2 bolso gramp",
+    "targets": [
+     "E2 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E2 Frente",
+    "plane": {
+     "origin": [
+      0,
+      20,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     265,
+     10,
+     7
+    ],
+    "body_name": "E2 Meio",
+    "name": "E2 corte 1"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E2 Meio",
+    "plane": {
+     "origin": [
+      0,
+      58,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     265,
+     40,
+     7
+    ],
+    "body_name": "E2 Tras",
+    "name": "E2 corte 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Frente",
+     "E2 Meio",
+     "E2 Tras"
+    ],
+    "color": "#eeeae2"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      314,
+      39.5,
+      125
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "E2 Alicate 1 perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      111
+     ],
+     [
+      30.5,
+      111
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      111
+     ],
+     [
+      -42.5,
+      111
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "E2 Alicate 1",
+    "name": "E2 Alicate 1"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Alicate 1"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      314,
+      52,
+      125
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "E2 Alicate 2 perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      111
+     ],
+     [
+      30.5,
+      111
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      111
+     ],
+     [
+      -42.5,
+      111
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "E2 Alicate 2",
+    "name": "E2 Alicate 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Alicate 2"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      314,
+      64.5,
+      125
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "E2 Alicate 3 perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      111
+     ],
+     [
+      30.5,
+      111
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      111
+     ],
+     [
+      -42.5,
+      111
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "E2 Alicate 3",
+    "name": "E2 Alicate 3"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Alicate 3"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     362.5,
+     40,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Lixa 1",
+    "body_name": "E2 Lixa 1"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Lixa 1"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     362.5,
+     48,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Lixa 2",
+    "body_name": "E2 Lixa 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Lixa 2"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     362.5,
+     56,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Lixa 3",
+    "body_name": "E2 Lixa 3"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Lixa 3"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     362.5,
+     64,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Lixa 4",
+    "body_name": "E2 Lixa 4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Lixa 4"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     362.5,
+     72,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Lixa 5",
+    "body_name": "E2 Lixa 5"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Lixa 5"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     387.5,
+     39.5,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Grampos 1",
+    "body_name": "E2 Grampos 1"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Grampos 1"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     387.5,
+     52.5,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Grampos 2",
+    "body_name": "E2 Grampos 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Grampos 2"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     387.5,
+     65.5,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Grampos 3",
+    "body_name": "E2 Grampos 3"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Grampos 3"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     272,
+     16,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Pinca 1",
+    "body_name": "E2 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     282,
+     16,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Pinca 2",
+    "body_name": "E2 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     292,
+     16,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Pinca 3",
+    "body_name": "E2 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     302,
+     16,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Pinca 4",
+    "body_name": "E2 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     312,
+     16,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Pinca 5",
+    "body_name": "E2 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     322,
+     16,
+     14
+    ],
+    "operation": "new",
+    "name": "E2 Pinca 6",
+    "body_name": "E2 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Pinca 1",
+     "E2 Pinca 2",
+     "E2 Pinca 3",
+     "E2 Pinca 4",
+     "E2 Pinca 5",
+     "E2 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     339,
+     7,
+     34
+    ],
+    "operation": "new",
+    "name": "E2 Esmalte 1",
+    "body_name": "E2 Esmalte 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     352.0,
+     20.0,
+     79
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "E2 Esmalte 1 tampa",
+    "body_name": "E2 Esmalte 1 tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "E2 Esmalte 1",
+    "tools": [
+     "E2 Esmalte 1 tampa"
+    ],
+    "operation": "join",
+    "name": "E2 Esmalte 1 uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Esmalte 1"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     372,
+     7,
+     34
+    ],
+    "operation": "new",
+    "name": "E2 Esmalte 2",
+    "body_name": "E2 Esmalte 2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     385.0,
+     20.0,
+     79
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "E2 Esmalte 2 tampa",
+    "body_name": "E2 Esmalte 2 tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "E2 Esmalte 2",
+    "tools": [
+     "E2 Esmalte 2 tampa"
+    ],
+    "operation": "join",
+    "name": "E2 Esmalte 2 uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Esmalte 2"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     405,
+     7,
+     34
+    ],
+    "operation": "new",
+    "name": "E2 Esmalte 3",
+    "body_name": "E2 Esmalte 3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     418.0,
+     20.0,
+     79
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "E2 Esmalte 3 tampa",
+    "body_name": "E2 Esmalte 3 tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "E2 Esmalte 3",
+    "tools": [
+     "E2 Esmalte 3 tampa"
+    ],
+    "operation": "join",
+    "name": "E2 Esmalte 3 uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2 Esmalte 3"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 0,
+    "name": "E2x Base sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     257.6,
+     217.6
+    ],
+    "p1": [
+     449.40000000000003,
+     305.4
+    ],
+    "radius": 12.4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "name": "E2x Base",
+    "body_name": "E2x Base"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      353.5,
+      217.6,
+      12
+     ]
+    ],
+    "radius": 1.5,
+    "name": "E2x Base borda"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 2,
+    "name": "E2x Base assento sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     259.7,
+     219.7
+    ],
+    "p1": [
+     447.29999999999995,
+     303.29999999999995
+    ],
+    "radius": 10.3
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 50,
+    "operation": "cut",
+    "name": "E2x Base assento",
+    "targets": [
+     "E2x Base"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2x Base"
+    ],
+    "color": "#cfd8dc"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 2,
+    "name": "E2x Frente sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     260,
+     220
+    ],
+    "p1": [
+     447,
+     303
+    ],
+    "radius": 10
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 62,
+    "operation": "new",
+    "name": "E2x Frente",
+    "body_name": "E2x Frente"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      353.5,
+      220,
+      64
+     ]
+    ],
+    "radius": 3,
+    "name": "E2x Frente borda"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2x bolso pinc sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     270,
+     228
+    ],
+    "p1": [
+     334,
+     252
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso pinc",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 34,
+    "name": "E2x bolso esm0 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     337,
+     225
+    ],
+    "p1": [
+     367,
+     255
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso esm0",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 34,
+    "name": "E2x bolso esm1 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     370,
+     225
+    ],
+    "p1": [
+     400,
+     255
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso esm1",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 34,
+    "name": "E2x bolso esm2 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     403,
+     225
+    ],
+    "p1": [
+     433,
+     255
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso esm2",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2x bolso alic sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     270,
+     258
+    ],
+    "p1": [
+     358,
+     298
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso alic",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2x bolso lixa sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     361,
+     258
+    ],
+    "p1": [
+     383,
+     298
+    ],
+    "radius": 3
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso lixa",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 14,
+    "name": "E2x bolso gramp sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     386,
+     258
+    ],
+    "p1": [
+     437,
+     298
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E2x bolso gramp",
+    "targets": [
+     "E2x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E2x Frente",
+    "plane": {
+     "origin": [
+      0,
+      240,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     265,
+     230,
+     7
+    ],
+    "body_name": "E2x Meio",
+    "name": "E2x corte 1"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E2x Meio",
+    "plane": {
+     "origin": [
+      0,
+      278,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     265,
+     260,
+     7
+    ],
+    "body_name": "E2x Tras",
+    "name": "E2x corte 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E2x Frente",
+     "E2x Meio",
+     "E2x Tras"
+    ],
+    "color": "#eeeae2"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "E2x Frente"
+    ],
+    "translate": [
+     0,
+     -25,
+     45
+    ],
+    "name": "E2x Frente explodido"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "E2x Meio"
+    ],
+    "translate": [
+     0,
+     0,
+     45
+    ],
+    "name": "E2x Meio explodido"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "E2x Tras"
+    ],
+    "translate": [
+     0,
+     25,
+     45
+    ],
+    "name": "E2x Tras explodido"
+   }
+  }
+ ]
+}

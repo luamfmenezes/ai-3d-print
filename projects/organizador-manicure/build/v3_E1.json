@@ -1,0 +1,2151 @@
+{
+ "commands": [
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 0,
+    "name": "E1 Frente sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     0,
+     0
+    ],
+    "p1": [
+     187,
+     83
+    ],
+    "radius": 10
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 62,
+    "operation": "new",
+    "name": "E1 Frente",
+    "body_name": "E1 Frente"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      93.5,
+      0,
+      62
+     ]
+    ],
+    "radius": 3,
+    "name": "E1 Frente borda"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1 bolso pinc sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     10,
+     8
+    ],
+    "p1": [
+     74,
+     32
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso pinc",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 32,
+    "name": "E1 bolso esm0 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     77,
+     5
+    ],
+    "p1": [
+     107,
+     35
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso esm0",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 32,
+    "name": "E1 bolso esm1 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     110,
+     5
+    ],
+    "p1": [
+     140,
+     35
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso esm1",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 32,
+    "name": "E1 bolso esm2 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     143,
+     5
+    ],
+    "p1": [
+     173,
+     35
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso esm2",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1 bolso alic sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     10,
+     38
+    ],
+    "p1": [
+     98,
+     78
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso alic",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1 bolso lixa sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     101,
+     38
+    ],
+    "p1": [
+     123,
+     78
+    ],
+    "radius": 3
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso lixa",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1 bolso gramp sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     126,
+     38
+    ],
+    "p1": [
+     177,
+     78
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1 bolso gramp",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E1 Frente",
+    "plane": {
+     "origin": [
+      0,
+      20,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     5,
+     10,
+     5
+    ],
+    "body_name": "E1 Meio",
+    "name": "E1 corte 1"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E1 Meio",
+    "plane": {
+     "origin": [
+      0,
+      58,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     5,
+     40,
+     5
+    ],
+    "body_name": "E1 Tras",
+    "name": "E1 corte 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Frente",
+     "E1 Meio",
+     "E1 Tras"
+    ],
+    "color": "#eeeae2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     42,
+     16.8,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Frente ima 20 0",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     42,
+     20,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio ima 20 0",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     125,
+     16.8,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Frente ima 20 1",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     125,
+     20,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio ima 20 1",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     158,
+     16.8,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Frente ima 20 2",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     158,
+     20,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio ima 20 2",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     5,
+     17,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1 Frente pino 20 0",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     5,
+     20,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio furo pino 20 0",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     180,
+     17,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1 Frente pino 20 1",
+    "targets": [
+     "E1 Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     180,
+     20,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio furo pino 20 1",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     54,
+     54.8,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio ima 58 0",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     54,
+     58,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Tras ima 58 0",
+    "targets": [
+     "E1 Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     150,
+     54.8,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Meio ima 58 1",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     150,
+     58,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Tras ima 58 1",
+    "targets": [
+     "E1 Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     5,
+     55,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1 Meio pino 58 0",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     5,
+     58,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Tras furo pino 58 0",
+    "targets": [
+     "E1 Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     182,
+     55,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1 Meio pino 58 1",
+    "targets": [
+     "E1 Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     182,
+     58,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1 Tras furo pino 58 1",
+    "targets": [
+     "E1 Tras"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      54,
+      39.5,
+      123
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "E1 Alicate 1 perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      111
+     ],
+     [
+      30.5,
+      111
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      111
+     ],
+     [
+      -42.5,
+      111
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "E1 Alicate 1",
+    "name": "E1 Alicate 1"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Alicate 1"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      54,
+      52,
+      123
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "E1 Alicate 2 perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      111
+     ],
+     [
+      30.5,
+      111
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      111
+     ],
+     [
+      -42.5,
+      111
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "E1 Alicate 2",
+    "name": "E1 Alicate 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Alicate 2"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      54,
+      64.5,
+      123
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "E1 Alicate 3 perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      111
+     ],
+     [
+      30.5,
+      111
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      111
+     ],
+     [
+      -42.5,
+      111
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "E1 Alicate 3",
+    "name": "E1 Alicate 3"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Alicate 3"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     102.5,
+     40,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Lixa 1",
+    "body_name": "E1 Lixa 1"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Lixa 1"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     102.5,
+     48,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Lixa 2",
+    "body_name": "E1 Lixa 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Lixa 2"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     102.5,
+     56,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Lixa 3",
+    "body_name": "E1 Lixa 3"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Lixa 3"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     102.5,
+     64,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Lixa 4",
+    "body_name": "E1 Lixa 4"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Lixa 4"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     102.5,
+     72,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Lixa 5",
+    "body_name": "E1 Lixa 5"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Lixa 5"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     127.5,
+     39.5,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Grampos 1",
+    "body_name": "E1 Grampos 1"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Grampos 1"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     127.5,
+     52.5,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Grampos 2",
+    "body_name": "E1 Grampos 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Grampos 2"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     127.5,
+     65.5,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Grampos 3",
+    "body_name": "E1 Grampos 3"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Grampos 3"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     12,
+     16,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Pinca 1",
+    "body_name": "E1 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     22,
+     16,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Pinca 2",
+    "body_name": "E1 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     32,
+     16,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Pinca 3",
+    "body_name": "E1 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     42,
+     16,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Pinca 4",
+    "body_name": "E1 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     52,
+     16,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Pinca 5",
+    "body_name": "E1 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     62,
+     16,
+     12
+    ],
+    "operation": "new",
+    "name": "E1 Pinca 6",
+    "body_name": "E1 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Pinca 1",
+     "E1 Pinca 2",
+     "E1 Pinca 3",
+     "E1 Pinca 4",
+     "E1 Pinca 5",
+     "E1 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     79,
+     7,
+     32
+    ],
+    "operation": "new",
+    "name": "E1 Esmalte 1",
+    "body_name": "E1 Esmalte 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     92.0,
+     20.0,
+     77
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "E1 Esmalte 1 tampa",
+    "body_name": "E1 Esmalte 1 tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "E1 Esmalte 1",
+    "tools": [
+     "E1 Esmalte 1 tampa"
+    ],
+    "operation": "join",
+    "name": "E1 Esmalte 1 uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Esmalte 1"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     112,
+     7,
+     32
+    ],
+    "operation": "new",
+    "name": "E1 Esmalte 2",
+    "body_name": "E1 Esmalte 2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     125.0,
+     20.0,
+     77
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "E1 Esmalte 2 tampa",
+    "body_name": "E1 Esmalte 2 tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "E1 Esmalte 2",
+    "tools": [
+     "E1 Esmalte 2 tampa"
+    ],
+    "operation": "join",
+    "name": "E1 Esmalte 2 uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Esmalte 2"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     145,
+     7,
+     32
+    ],
+    "operation": "new",
+    "name": "E1 Esmalte 3",
+    "body_name": "E1 Esmalte 3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     158.0,
+     20.0,
+     77
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "E1 Esmalte 3 tampa",
+    "body_name": "E1 Esmalte 3 tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "E1 Esmalte 3",
+    "tools": [
+     "E1 Esmalte 3 tampa"
+    ],
+    "operation": "join",
+    "name": "E1 Esmalte 3 uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1 Esmalte 3"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 0,
+    "name": "E1x Frente sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     0,
+     220
+    ],
+    "p1": [
+     187,
+     303
+    ],
+    "radius": 10
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 62,
+    "operation": "new",
+    "name": "E1x Frente",
+    "body_name": "E1x Frente"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      93.5,
+      220,
+      62
+     ]
+    ],
+    "radius": 3,
+    "name": "E1x Frente borda"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1x bolso pinc sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     10,
+     228
+    ],
+    "p1": [
+     74,
+     252
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso pinc",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 32,
+    "name": "E1x bolso esm0 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     77,
+     225
+    ],
+    "p1": [
+     107,
+     255
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso esm0",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 32,
+    "name": "E1x bolso esm1 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     110,
+     225
+    ],
+    "p1": [
+     140,
+     255
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso esm1",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 32,
+    "name": "E1x bolso esm2 sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     143,
+     225
+    ],
+    "p1": [
+     173,
+     255
+    ],
+    "radius": 6
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso esm2",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1x bolso alic sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     10,
+     258
+    ],
+    "p1": [
+     98,
+     298
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso alic",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1x bolso lixa sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     101,
+     258
+    ],
+    "p1": [
+     123,
+     298
+    ],
+    "radius": 3
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso lixa",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": 12,
+    "name": "E1x bolso gramp sk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     126,
+     258
+    ],
+    "p1": [
+     177,
+     298
+    ],
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 100,
+    "operation": "cut",
+    "name": "E1x bolso gramp",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E1x Frente",
+    "plane": {
+     "origin": [
+      0,
+      240,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     5,
+     230,
+     5
+    ],
+    "body_name": "E1x Meio",
+    "name": "E1x corte 1"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "E1x Meio",
+    "plane": {
+     "origin": [
+      0,
+      278,
+      0
+     ],
+     "normal": [
+      0,
+      1,
+      0
+     ]
+    },
+    "keep_name_at": [
+     5,
+     260,
+     5
+    ],
+    "body_name": "E1x Tras",
+    "name": "E1x corte 2"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "E1x Frente",
+     "E1x Meio",
+     "E1x Tras"
+    ],
+    "color": "#eeeae2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     42,
+     236.8,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Frente ima 20 0",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     42,
+     240,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio ima 20 0",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     125,
+     236.8,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Frente ima 20 1",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     125,
+     240,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio ima 20 1",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     158,
+     236.8,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Frente ima 20 2",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     158,
+     240,
+     16
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio ima 20 2",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     5,
+     237,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1x Frente pino 20 0",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     5,
+     240,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio furo pino 20 0",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     180,
+     237,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1x Frente pino 20 1",
+    "targets": [
+     "E1x Frente"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     180,
+     240,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio furo pino 20 1",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     54,
+     274.8,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio ima 58 0",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     54,
+     278,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Tras ima 58 0",
+    "targets": [
+     "E1x Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     150,
+     274.8,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Meio ima 58 1",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 6.2,
+    "height": 3.2,
+    "base": [
+     150,
+     278,
+     6
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Tras ima 58 1",
+    "targets": [
+     "E1x Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     5,
+     275,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1x Meio pino 58 0",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     5,
+     278,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Tras furo pino 58 0",
+    "targets": [
+     "E1x Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4,
+    "height": 7,
+    "base": [
+     182,
+     275,
+     50
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "E1x Meio pino 58 1",
+    "targets": [
+     "E1x Meio"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.4,
+    "height": 4.6,
+    "base": [
+     182,
+     278,
+     50
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "name": "E1x Tras furo pino 58 1",
+    "targets": [
+     "E1x Tras"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "E1x Frente"
+    ],
+    "translate": [
+     0,
+     -30,
+     0
+    ],
+    "name": "E1x Frente explodido"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "E1x Tras"
+    ],
+    "translate": [
+     0,
+     30,
+     0
+    ],
+    "name": "E1x Tras explodido"
+   }
+  }
+ ]
+}
