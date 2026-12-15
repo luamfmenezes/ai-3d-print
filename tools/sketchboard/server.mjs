@@ -59,7 +59,12 @@ function broadcast(board, payload) {
 }
 
 // Watch boards dir: when Claude (or anything else) edits scene.json, push to browsers.
+// Every broadcast carries `rev` (bumped on each change) and `from` (the clientId that caused it, if any), so a
+// browser never re-applies its own save — that echo used to redraw the board while the user was drawing.
 const lastWritten = new Map(); // board -> content string we wrote ourselves
+const ownFiles = new Set();    // "<board>/files/<name>" written by a PUT (the browser already has them)
+const revs = new Map();        // board -> revision counter
+const bumpRev = (board) => { const r = (revs.get(board) || 0) + 1; revs.set(board, r); return r; };
 const watchTimers = new Map();
 fs.mkdirSync(BOARDS_DIR, { recursive: true });
 fs.watch(BOARDS_DIR, { recursive: true }, (_ev, file) => {
@@ -67,13 +72,14 @@ fs.watch(BOARDS_DIR, { recursive: true }, (_ev, file) => {
   const parts = file.split(path.sep);
   const board = parts[0];
   if (!(parts[1] === "scene.json" || parts[1] === "files")) return;
+  if (parts[1] === "files" && (!parts[2] || ownFiles.has(`${board}/files/${parts[2]}`))) return;
   clearTimeout(watchTimers.get(board));
   watchTimers.set(board, setTimeout(() => {
     let content = "";
     try { content = fs.readFileSync(path.join(boardDir(board), "scene.json"), "utf8"); } catch {}
     if (parts[1] === "scene.json" && content === lastWritten.get(board)) return; // our own write
     lastWritten.set(board, content);
-    broadcast(board, { type: "scene-changed" });
+    broadcast(board, { type: "scene-changed", rev: bumpRev(board), from: null });
   }, 120));
 });
 
@@ -143,23 +149,29 @@ http.createServer(async (req, res) => {
     }
 
     if (url.pathname === "/api/scene" && req.method === "GET") {
+      // ?files=none → no images; ?files=id1,id2 → only those (the browser asks only for images it lacks)
       const scene = readScene(board);
-      return json(res, 200, { ...scene, files: readFiles(board) });
+      const want = url.searchParams.get("files");
+      const files = want === "none" ? {} : readFiles(board, want ? new Set(want.split(",")) : null);
+      return json(res, 200, { ...scene, files, rev: revs.get(board) || 0 });
     }
 
     if (url.pathname === "/api/scene" && req.method === "PUT") {
       const incoming = JSON.parse((await body(req)).toString("utf8"));
-      for (const f of Object.values(incoming.files || {})) saveFile(board, f);
+      for (const f of Object.values(incoming.files || {})) { const name = saveFile(board, f); if (name) ownFiles.add(`${board}/files/${name}`); }
       const current = readScene(board);
       const merged = {
         ...current,
         elements: mergeElements(current.elements, incoming.elements || []),
         appState: { ...current.appState, ...(incoming.appState || {}) },
       };
-      lastWritten.set(board, writeScene(board, merged));
-      // Tell *other* tabs (not Claude) that something changed.
-      for (const c of clients.get(board) || []) if (c.clientId !== incoming.clientId) c.write(`data: ${JSON.stringify({ type: "scene-changed" })}\n\n`);
-      return json(res, 200, { ok: true, count: merged.elements.length });
+      const content = writeScene(board, merged);
+      const changed = content !== lastWritten.get(board);
+      lastWritten.set(board, content);
+      const rev = changed ? bumpRev(board) : revs.get(board) || 0;
+      // Tell *other* tabs that something changed (the sender skips it by `from`).
+      if (changed) for (const c of clients.get(board) || []) if (c.clientId !== incoming.clientId) c.write(`data: ${JSON.stringify({ type: "scene-changed", rev, from: incoming.clientId })}\n\n`);
+      return json(res, 200, { ok: true, count: merged.elements.length, rev });
     }
 
     if (url.pathname === "/api/snapshot" && req.method === "POST") {
