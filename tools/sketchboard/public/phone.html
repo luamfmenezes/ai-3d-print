@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#7048e8" />
+  <title>Sketchboard · phone</title>
+  <style>
+    :root { --fg: #1e1e1e; --muted: #6b6b76; --bg: #f6f6f9; --card: #fff; --line: #e4e4ea; --accent: #7048e8; --ok: #2f9e44; --err: #e03131; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #ececf1; --muted: #a0a0ab; --bg: #121214; --card: #1d1d21; --line: #2c2c33; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.4 -apple-system, system-ui, sans-serif; color: var(--fg); background: var(--bg);
+      padding: max(14px, env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom)); }
+    header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    header h1 { font-size: 19px; margin: 0; flex: 1; }
+    select, input[type=text] { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+    input[type=text] { width: 100%; margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+    .btn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 84px;
+      border-radius: 14px; border: 1px solid var(--line); background: var(--card); font-weight: 600; text-align: center; cursor: pointer; user-select: none; }
+    .btn.primary { grid-column: 1 / -1; background: var(--accent); color: #fff; border: 0; min-height: 96px; font-size: 18px; }
+    .btn span { font-size: 26px; line-height: 1; }
+    .btn small { font-weight: 400; color: var(--muted); font-size: 12px; }
+    .btn.primary small { color: #e5dcff; }
+    .btn input { display: none; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin-top: 14px; }
+    .card h2 { font-size: 15px; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; }
+    .card h2 a { font-weight: 500; font-size: 14px; color: var(--accent); text-decoration: none; }
+    #queue:empty { display: none; }
+    .item { display: flex; gap: 10px; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14px; }
+    .item:first-child { border-top: 0; }
+    .item .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .item .st { font-size: 13px; color: var(--muted); }
+    .item .st.ok { color: var(--ok); } .item .st.err { color: var(--err); }
+    progress { width: 70px; }
+    #snap[hidden] { display: none; }
+    #snap { width: 100%; border-radius: 8px; background: #fff; display: block; min-height: 60px; }
+    #snapEmpty { color: var(--muted); font-size: 14px; }
+    #recent { font-size: 13px; color: var(--muted); max-height: 160px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📐 Sketchboard</h1>
+    <select id="board" aria-label="Board"></select>
+  </header>
+
+  <input id="caption" type="text" placeholder="What is it? e.g. “TV back, tape along the bottom edge”" autocomplete="off" />
+
+  <div class="grid">
+    <label class="btn primary"><span>📷</span>Take photo<small>use a tape measure or ruler in the shot</small>
+      <input id="cam" type="file" accept="image/*" capture="environment" /></label>
+    <label class="btn"><span>🖼️</span>From library<small>several at once</small>
+      <input id="lib" type="file" accept="image/*" multiple /></label>
+    <label class="btn"><span>🧊</span>3D scan / file<small>.usdz .obj .stl .ply .glb</small>
+      <input id="any" type="file" multiple /></label>
+  </div>
+
+  <div class="card" id="queueCard" hidden><h2>Sending</h2><div id="queue"></div></div>
+
+  <div class="card">
+    <h2>Board <a id="full" href="#">✏️ open to draw</a></h2>
+    <img id="snap" alt="Current board" hidden />
+    <div id="snapEmpty">No picture of the board yet: open it on the Mac once.</div>
+  </div>
+
+  <div class="card"><h2>Already sent</h2><div id="recent">—</div></div>
+
+  <script src="/phone.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+ "ironing_type": "top",
+ "ironing_flow": "15%",
+ "ironing_spacing": "0.15",
+ "ironing_speed": "60",
+ "top_shell_layers": "5",
+ "top_surface_pattern": "monotonicline",
+ "bottom_surface_pattern": "monotonicline",
+ "sparse_infill_density": "20%",
+ "wall_loops": "3",
+ "enable_support": "0",
+ "brim_type": "no_brim"
+}

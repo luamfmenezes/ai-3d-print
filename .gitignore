@@ -1,2 +1,8 @@
 node_modules/
 .DS_Store
+.~*.lock
+*.sc.bak
+tools/sketchboard/.phone-token
+tools/sketchboard/boards/*/uploads/
+tools/print/.printer-ip
+__pycache__/
