@@ -1,0 +1,305 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 175,
+    "width": 19,
+    "height": 4,
+    "corner": [
+     0,
+     160,
+     0
+    ],
+    "operation": "new",
+    "name": "Lixa",
+    "body_name": "Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     0,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Pinca 1",
+    "body_name": "Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     10,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Pinca 2",
+    "body_name": "Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     20,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Pinca 3",
+    "body_name": "Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     30,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Pinca 4",
+    "body_name": "Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     40,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Pinca 5",
+    "body_name": "Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     50,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Pinca 6",
+    "body_name": "Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Pinca 1",
+     "Pinca 2",
+     "Pinca 3",
+     "Pinca 4",
+     "Pinca 5",
+     "Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     80,
+     60,
+     0
+    ],
+    "operation": "new",
+    "name": "Esmalte",
+    "body_name": "Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     93.0,
+     73.0,
+     45
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "Esmalte tampa",
+    "body_name": "Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "Esmalte",
+    "tools": [
+     "Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 92,
+    "height": 10,
+    "corner": [
+     130,
+     40,
+     0
+    ],
+    "operation": "new",
+    "name": "Grampos",
+    "body_name": "Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      240,
+      40,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "Alicate",
+    "name": "Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  }
+ ]
+}

@@ -8,5 +8,5 @@
   "pngHeight": 570,
   "scale": 0.2351673880981312,
   "note": "sceneX = minX - padding + pixelX/scale ; sceneY = minY - padding + pixelY/scale",
-  "updatedAt": "2026-12-14T18:34:38.016Z"
+  "updatedAt": "2026-12-15T18:08:41.552Z"
 }

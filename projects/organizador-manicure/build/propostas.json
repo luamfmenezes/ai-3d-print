@@ -1,0 +1,2734 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 195,
+    "width": 186,
+    "height": 16,
+    "corner": [
+     0,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P1 Bandeja",
+    "body_name": "P1 Bandeja"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 22,
+    "width": 178,
+    "height": 7,
+    "corner": [
+     4,
+     4,
+     10
+    ],
+    "operation": "cut",
+    "name": "P1 rebaixo lixa",
+    "targets": [
+     "P1 Bandeja"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 88,
+    "width": 110,
+    "height": 15,
+    "corner": [
+     32.5,
+     72,
+     2
+    ],
+    "operation": "cut",
+    "name": "P1 rebaixo alicate",
+    "targets": [
+     "P1 Bandeja"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 95,
+    "width": 51,
+    "height": 13,
+    "corner": [
+     29,
+     18,
+     4
+    ],
+    "operation": "cut",
+    "name": "P1 rebaixo grampos",
+    "targets": [
+     "P1 Bandeja"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 64,
+    "width": 98,
+    "height": 11,
+    "corner": [
+     127,
+     84,
+     6
+    ],
+    "operation": "cut",
+    "name": "P1 rebaixo pincas",
+    "targets": [
+     "P1 Bandeja"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 15,
+    "corner": [
+     144.5,
+     52,
+     2
+    ],
+    "operation": "cut",
+    "name": "P1 furo esmalte",
+    "targets": [
+     "P1 Bandeja"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P1 Bandeja"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 175,
+    "height": 4,
+    "corner": [
+     5.5,
+     5.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P1 Lixa",
+    "body_name": "P1 Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P1 Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      76.5,
+      73.5,
+      2
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "P1 Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "P1 Alicate",
+    "name": "P1 Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P1 Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 92,
+    "width": 48,
+    "height": 10,
+    "corner": [
+     30.5,
+     19.5,
+     4
+    ],
+    "operation": "new",
+    "name": "P1 Grampos",
+    "body_name": "P1 Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P1 Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     129,
+     85.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P1 Pinca 1",
+    "body_name": "P1 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     139,
+     85.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P1 Pinca 2",
+    "body_name": "P1 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     149,
+     85.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P1 Pinca 3",
+    "body_name": "P1 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     159,
+     85.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P1 Pinca 4",
+    "body_name": "P1 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     169,
+     85.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P1 Pinca 5",
+    "body_name": "P1 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     179,
+     85.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P1 Pinca 6",
+    "body_name": "P1 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P1 Pinca 1",
+     "P1 Pinca 2",
+     "P1 Pinca 3",
+     "P1 Pinca 4",
+     "P1 Pinca 5",
+     "P1 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     146.0,
+     53.5,
+     2
+    ],
+    "operation": "new",
+    "name": "P1 Esmalte",
+    "body_name": "P1 Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     159.0,
+     66.5,
+     47
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "P1 Esmalte tampa",
+    "body_name": "P1 Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P1 Esmalte",
+    "tools": [
+     "P1 Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "P1 Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P1 Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 173,
+    "width": 53,
+    "height": 60,
+    "corner": [
+     260,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P2 Vertical",
+    "body_name": "P2 Vertical"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 88,
+    "width": 15,
+    "height": 60,
+    "corner": [
+     263,
+     35,
+     3
+    ],
+    "operation": "cut",
+    "name": "P2 fenda alicate",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 22,
+    "width": 7,
+    "height": 60,
+    "corner": [
+     354,
+     39,
+     3
+    ],
+    "operation": "cut",
+    "name": "P2 fenda lixa",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 51,
+    "width": 13,
+    "height": 60,
+    "corner": [
+     379,
+     36,
+     3
+    ],
+    "operation": "cut",
+    "name": "P2 fenda grampos",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 64,
+    "width": 24,
+    "height": 60,
+    "corner": [
+     263,
+     5.5,
+     10
+    ],
+    "operation": "cut",
+    "name": "P2 copo pincas",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 60,
+    "corner": [
+     330,
+     3,
+     30
+    ],
+    "operation": "cut",
+    "name": "P2 furo esmalte 1",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 60,
+    "corner": [
+     362,
+     3,
+     30
+    ],
+    "operation": "cut",
+    "name": "P2 furo esmalte 2",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 60,
+    "corner": [
+     394,
+     3,
+     30
+    ],
+    "operation": "cut",
+    "name": "P2 furo esmalte 3",
+    "targets": [
+     "P2 Vertical"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P2 Vertical"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      307,
+      36.5,
+      110
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "P2 Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "P2 Alicate",
+    "name": "P2 Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P2 Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     355.5,
+     39.75,
+     3
+    ],
+    "operation": "new",
+    "name": "P2 Lixa",
+    "body_name": "P2 Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P2 Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     380.5,
+     37.5,
+     3
+    ],
+    "operation": "new",
+    "name": "P2 Grampos",
+    "body_name": "P2 Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P2 Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     265,
+     13.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P2 Pinca 1",
+    "body_name": "P2 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     275,
+     13.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P2 Pinca 2",
+    "body_name": "P2 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     285,
+     13.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P2 Pinca 3",
+    "body_name": "P2 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     295,
+     13.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P2 Pinca 4",
+    "body_name": "P2 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     305,
+     13.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P2 Pinca 5",
+    "body_name": "P2 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     315,
+     13.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P2 Pinca 6",
+    "body_name": "P2 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P2 Pinca 1",
+     "P2 Pinca 2",
+     "P2 Pinca 3",
+     "P2 Pinca 4",
+     "P2 Pinca 5",
+     "P2 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     331.5,
+     4.5,
+     30
+    ],
+    "operation": "new",
+    "name": "P2 Esmalte",
+    "body_name": "P2 Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     344.5,
+     17.5,
+     75
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "P2 Esmalte tampa",
+    "body_name": "P2 Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P2 Esmalte",
+    "tools": [
+     "P2 Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "P2 Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P2 Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 150,
+    "width": 117,
+    "height": 18,
+    "corner": [
+     520,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P3 Degraus",
+    "body_name": "P3 Degraus"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 150,
+    "width": 37,
+    "height": 55,
+    "corner": [
+     520,
+     117,
+     0
+    ],
+    "operation": "join",
+    "name": "P3 bloco",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 88,
+    "width": 110,
+    "height": 20,
+    "corner": [
+     524,
+     4,
+     4
+    ],
+    "operation": "cut",
+    "name": "P3 rebaixo alicate",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 51,
+    "width": 95,
+    "height": 20,
+    "corner": [
+     615,
+     4,
+     6
+    ],
+    "operation": "cut",
+    "name": "P3 rebaixo grampos",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 22,
+    "width": 7,
+    "height": 60,
+    "corner": [
+     526,
+     132,
+     5
+    ],
+    "operation": "cut",
+    "name": "P3 fenda lixa",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 40,
+    "width": 24,
+    "height": 60,
+    "corner": [
+     551,
+     123.5,
+     10
+    ],
+    "operation": "cut",
+    "name": "P3 copo pincas",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 60,
+    "corner": [
+     594,
+     121,
+     27
+    ],
+    "operation": "cut",
+    "name": "P3 furo esmalte 1",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 60,
+    "corner": [
+     626,
+     121,
+     27
+    ],
+    "operation": "cut",
+    "name": "P3 furo esmalte 2",
+    "targets": [
+     "P3 Degraus"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P3 Degraus"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      568,
+      5.5,
+      4
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "P3 Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "P3 Alicate",
+    "name": "P3 Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P3 Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 92,
+    "height": 10,
+    "corner": [
+     616.5,
+     5.5,
+     6
+    ],
+    "operation": "new",
+    "name": "P3 Grampos",
+    "body_name": "P3 Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P3 Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     527.5,
+     132.75,
+     5
+    ],
+    "operation": "new",
+    "name": "P3 Lixa",
+    "body_name": "P3 Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P3 Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     553,
+     125.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P3 Pinca 1",
+    "body_name": "P3 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     564,
+     125.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P3 Pinca 2",
+    "body_name": "P3 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     575,
+     125.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P3 Pinca 3",
+    "body_name": "P3 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     553,
+     135.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P3 Pinca 4",
+    "body_name": "P3 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     564,
+     135.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P3 Pinca 5",
+    "body_name": "P3 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     575,
+     135.5,
+     10
+    ],
+    "operation": "new",
+    "name": "P3 Pinca 6",
+    "body_name": "P3 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P3 Pinca 1",
+     "P3 Pinca 2",
+     "P3 Pinca 3",
+     "P3 Pinca 4",
+     "P3 Pinca 5",
+     "P3 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     595.5,
+     122.5,
+     27
+    ],
+    "operation": "new",
+    "name": "P3 Esmalte",
+    "body_name": "P3 Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     608.5,
+     135.5,
+     72
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "P3 Esmalte tampa",
+    "body_name": "P3 Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P3 Esmalte",
+    "tools": [
+     "P3 Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "P3 Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P3 Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 189.8,
+    "width": 182.8,
+    "height": 30,
+    "corner": [
+     780,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P4 Estojo",
+    "body_name": "P4 Estojo"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 185.0,
+    "width": 178.0,
+    "height": 30,
+    "corner": [
+     782.4,
+     2.4,
+     2
+    ],
+    "operation": "cut",
+    "name": "P4 cavidade",
+    "targets": [
+     "P4 Estojo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 2.0,
+    "width": 178,
+    "height": 20,
+    "corner": [
+     804.4,
+     2.4,
+     2
+    ],
+    "operation": "join",
+    "name": "P4 divisoria 1",
+    "targets": [
+     "P4 Estojo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 2.0,
+    "width": 178,
+    "height": 20,
+    "corner": [
+     901.4,
+     2.4,
+     2
+    ],
+    "operation": "join",
+    "name": "P4 divisoria 2",
+    "targets": [
+     "P4 Estojo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 95,
+    "width": 2.0,
+    "height": 20,
+    "corner": [
+     806.4,
+     53.4,
+     2
+    ],
+    "operation": "join",
+    "name": "P4 divisoria 3",
+    "targets": [
+     "P4 Estojo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 64,
+    "width": 2.0,
+    "height": 20,
+    "corner": [
+     903.4,
+     70.4,
+     2
+    ],
+    "operation": "join",
+    "name": "P4 divisoria 4",
+    "targets": [
+     "P4 Estojo"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Estojo"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 189.8,
+    "width": 182.8,
+    "height": 3,
+    "corner": [
+     780,
+     0,
+     45
+    ],
+    "operation": "new",
+    "name": "P4 Tampa",
+    "body_name": "P4 Tampa"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 184.4,
+    "width": 177.4,
+    "height": 2,
+    "corner": [
+     782.6999999999999,
+     2.6999999999999997,
+     43
+    ],
+    "operation": "join",
+    "name": "P4 aba tampa",
+    "targets": [
+     "P4 Tampa"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 180.4,
+    "width": 173.4,
+    "height": 2.5,
+    "corner": [
+     784.6999999999999,
+     4.699999999999999,
+     42.5
+    ],
+    "operation": "cut",
+    "name": "P4 aba oca",
+    "targets": [
+     "P4 Tampa"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Tampa"
+    ],
+    "color": "#f2efe9",
+    "opacity": 0.35
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 175,
+    "height": 4,
+    "corner": [
+     783.9,
+     3.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Lixa",
+    "body_name": "P4 Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 92,
+    "width": 48,
+    "height": 10,
+    "corner": [
+     807.9,
+     3.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Grampos",
+    "body_name": "P4 Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      853.9,
+      56.9,
+      2
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "P4 Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "P4 Alicate",
+    "name": "P4 Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 45,
+    "height": 26,
+    "corner": [
+     922.4,
+     3.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Esmalte",
+    "body_name": "P4 Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     935.4,
+     48.9,
+     15.0
+    ],
+    "axis": "Y",
+    "operation": "new",
+    "name": "P4 Esmalte tampa",
+    "body_name": "P4 Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P4 Esmalte",
+    "tools": [
+     "P4 Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "P4 Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     905.4,
+     73.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Pinca 1",
+    "body_name": "P4 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     915.4,
+     73.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Pinca 2",
+    "body_name": "P4 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     925.4,
+     73.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Pinca 3",
+    "body_name": "P4 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     935.4,
+     73.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Pinca 4",
+    "body_name": "P4 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     945.4,
+     73.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Pinca 5",
+    "body_name": "P4 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     955.4,
+     73.9,
+     2
+    ],
+    "operation": "new",
+    "name": "P4 Pinca 6",
+    "body_name": "P4 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P4 Pinca 1",
+     "P4 Pinca 2",
+     "P4 Pinca 3",
+     "P4 Pinca 4",
+     "P4 Pinca 5",
+     "P4 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 118,
+    "height": 60,
+    "base": [
+     1099,
+     59,
+     0
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "P5 Redondo",
+    "body_name": "P5 Redondo"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 88,
+    "width": 15,
+    "height": 60,
+    "corner": [
+     1055,
+     73.5,
+     5
+    ],
+    "operation": "cut",
+    "name": "P5 fenda alicate",
+    "targets": [
+     "P5 Redondo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 51,
+    "width": 13,
+    "height": 60,
+    "corner": [
+     1051.5,
+     52.5,
+     5
+    ],
+    "operation": "cut",
+    "name": "P5 fenda grampos",
+    "targets": [
+     "P5 Redondo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 22,
+    "width": 7,
+    "height": 60,
+    "corner": [
+     1113,
+     55.5,
+     5
+    ],
+    "operation": "cut",
+    "name": "P5 fenda lixa",
+    "targets": [
+     "P5 Redondo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 36,
+    "width": 24,
+    "height": 60,
+    "corner": [
+     1061,
+     21,
+     15
+    ],
+    "operation": "cut",
+    "name": "P5 copo pincas",
+    "targets": [
+     "P5 Redondo"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 60,
+    "corner": [
+     1106.5,
+     18.5,
+     32
+    ],
+    "operation": "cut",
+    "name": "P5 furo esmalte",
+    "targets": [
+     "P5 Redondo"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P5 Redondo"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      1099,
+      75.0,
+      112
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "name": "P5 Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "P5 Alicate",
+    "name": "P5 Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P5 Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 48,
+    "width": 10,
+    "height": 92,
+    "corner": [
+     1053.0,
+     54.0,
+     5
+    ],
+    "operation": "new",
+    "name": "P5 Grampos",
+    "body_name": "P5 Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P5 Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 4,
+    "height": 175,
+    "corner": [
+     1114.5,
+     56.25,
+     5
+    ],
+    "operation": "new",
+    "name": "P5 Lixa",
+    "body_name": "P5 Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P5 Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     1062.5,
+     23,
+     15
+    ],
+    "operation": "new",
+    "name": "P5 Pinca 1",
+    "body_name": "P5 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     1073.5,
+     23,
+     15
+    ],
+    "operation": "new",
+    "name": "P5 Pinca 2",
+    "body_name": "P5 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     1084.5,
+     23,
+     15
+    ],
+    "operation": "new",
+    "name": "P5 Pinca 3",
+    "body_name": "P5 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     1062.5,
+     33,
+     15
+    ],
+    "operation": "new",
+    "name": "P5 Pinca 4",
+    "body_name": "P5 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     1073.5,
+     33,
+     15
+    ],
+    "operation": "new",
+    "name": "P5 Pinca 5",
+    "body_name": "P5 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 8,
+    "height": 95,
+    "corner": [
+     1084.5,
+     33,
+     15
+    ],
+    "operation": "new",
+    "name": "P5 Pinca 6",
+    "body_name": "P5 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P5 Pinca 1",
+     "P5 Pinca 2",
+     "P5 Pinca 3",
+     "P5 Pinca 4",
+     "P5 Pinca 5",
+     "P5 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     1108,
+     20,
+     32
+    ],
+    "operation": "new",
+    "name": "P5 Esmalte",
+    "body_name": "P5 Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     1121.0,
+     33.0,
+     77
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "P5 Esmalte tampa",
+    "body_name": "P5 Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P5 Esmalte",
+    "tools": [
+     "P5 Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "P5 Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P5 Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26.0,
+    "width": 182.0,
+    "height": 12,
+    "corner": [
+     1300,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P6 Bin lixa",
+    "body_name": "P6 Bin lixa"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 22,
+    "width": 178,
+    "height": 12,
+    "corner": [
+     1302.0,
+     2.0,
+     1.6
+    ],
+    "operation": "cut",
+    "name": "P6 Bin lixa oco",
+    "targets": [
+     "P6 Bin lixa"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Bin lixa"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 19,
+    "width": 175,
+    "height": 4,
+    "corner": [
+     1303.5,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Lixa",
+    "body_name": "P6 Lixa"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Lixa"
+    ],
+    "color": "#d9a441"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 92.0,
+    "width": 114.0,
+    "height": 20,
+    "corner": [
+     1330.0,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P6 Bin alicate",
+    "body_name": "P6 Bin alicate"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 88,
+    "width": 110,
+    "height": 20,
+    "corner": [
+     1332.0,
+     2.0,
+     1.6
+    ],
+    "operation": "cut",
+    "name": "P6 Bin alicate oco",
+    "targets": [
+     "P6 Bin alicate"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Bin alicate"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      1376.0,
+      3.5,
+      1.6
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "P6 Alicate perfil"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      11,
+      30
+     ],
+     [
+      42.5,
+      107
+     ],
+     [
+      30.5,
+      107
+     ],
+     [
+      0,
+      45
+     ],
+     [
+      -30.5,
+      107
+     ],
+     [
+      -42.5,
+      107
+     ],
+     [
+      -11,
+      30
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 12,
+    "operation": "new",
+    "body_name": "P6 Alicate",
+    "name": "P6 Alicate"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Alicate"
+    ],
+    "color": "#1f8a8f"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 99.0,
+    "width": 55.0,
+    "height": 16,
+    "corner": [
+     1330.0,
+     118.0,
+     0
+    ],
+    "operation": "new",
+    "name": "P6 Bin grampos",
+    "body_name": "P6 Bin grampos"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 95,
+    "width": 51,
+    "height": 16,
+    "corner": [
+     1332.0,
+     120.0,
+     1.6
+    ],
+    "operation": "cut",
+    "name": "P6 Bin grampos oco",
+    "targets": [
+     "P6 Bin grampos"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Bin grampos"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 92,
+    "width": 48,
+    "height": 10,
+    "corner": [
+     1333.5,
+     121.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Grampos",
+    "body_name": "P6 Grampos"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Grampos"
+    ],
+    "color": "#3a4a5a"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 68.0,
+    "width": 102.0,
+    "height": 14,
+    "corner": [
+     1433.0,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "P6 Bin pincas",
+    "body_name": "P6 Bin pincas"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 64,
+    "width": 98,
+    "height": 14,
+    "corner": [
+     1435.0,
+     2.0,
+     1.6
+    ],
+    "operation": "cut",
+    "name": "P6 Bin pincas oco",
+    "targets": [
+     "P6 Bin pincas"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Bin pincas"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     1437.0,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Pinca 1",
+    "body_name": "P6 Pinca 1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     1447.0,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Pinca 2",
+    "body_name": "P6 Pinca 2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     1457.0,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Pinca 3",
+    "body_name": "P6 Pinca 3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     1467.0,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Pinca 4",
+    "body_name": "P6 Pinca 4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     1477.0,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Pinca 5",
+    "body_name": "P6 Pinca 5"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 10,
+    "width": 95,
+    "height": 6,
+    "corner": [
+     1487.0,
+     3.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Pinca 6",
+    "body_name": "P6 Pinca 6"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Pinca 1",
+     "P6 Pinca 2",
+     "P6 Pinca 3",
+     "P6 Pinca 4",
+     "P6 Pinca 5",
+     "P6 Pinca 6"
+    ],
+    "color": "#b9bcc2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 33.0,
+    "width": 33.0,
+    "height": 35,
+    "corner": [
+     1433.0,
+     106.0,
+     0
+    ],
+    "operation": "new",
+    "name": "P6 Copo esmalte",
+    "body_name": "P6 Copo esmalte"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 29,
+    "width": 29,
+    "height": 35,
+    "corner": [
+     1435.0,
+     108.0,
+     1.6
+    ],
+    "operation": "cut",
+    "name": "P6 Copo esmalte oco",
+    "targets": [
+     "P6 Copo esmalte"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Copo esmalte"
+    ],
+    "color": "#f2efe9"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 26,
+    "width": 26,
+    "height": 45,
+    "corner": [
+     1436.5,
+     109.5,
+     1.6
+    ],
+    "operation": "new",
+    "name": "P6 Esmalte",
+    "body_name": "P6 Esmalte"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 16,
+    "height": 20,
+    "base": [
+     1449.5,
+     122.5,
+     46.6
+    ],
+    "axis": "Z",
+    "operation": "new",
+    "name": "P6 Esmalte tampa",
+    "body_name": "P6 Esmalte tampa"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P6 Esmalte",
+    "tools": [
+     "P6 Esmalte tampa"
+    ],
+    "operation": "join",
+    "name": "P6 Esmalte uniao"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "P6 Esmalte"
+    ],
+    "color": "#e27fa6"
+   }
+  }
+ ]
+}
